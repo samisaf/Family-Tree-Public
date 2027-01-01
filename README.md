@@ -11,7 +11,7 @@ Turn a photo of a family tree, or what you know about your family, into an inter
 - **Start from a photo or from scratch.** An AI reads the names in a photo and how people are related, and the tree is there at once. You then check each name beside its place in the photo. Until you have, a dashed line around the person shows it. Or type one name, and add parents, partners and children from there.
 - **Explore.** Zoom, drag, and find anyone by any version of their name.
 - **Show someone's line.** Play an animation that climbs to their oldest known ancestor, and save it as a video or a web page.
-- **Make a film with music.** Choose **Film with music** to tell the same line in one of six Arabic and Western styles: Damascene, Andalusian tiles, Astrolabe sky, Art Deco, Watercolor garden or Stained glass. Download it as an MP4 video, or as a small HTML page that plays in a browser.
+- **Make a film with music.** Choose **Film with music** to tell the same line in one of six Arabic and Western styles: Damascene, Andalusian tiles, Astrolabe sky, Art Deco, Watercolor garden or Stained glass. Download it as an MP4 video, or as a small HTML page that plays in a browser. To emphasize others in the tree, mark them as important on their page, or add them in the film's options. The film then stops at them too.
 - **Share.** Save the whole tree as one web page for relatives. Details about people who may be living are left out unless you choose otherwise.
 - **Take it elsewhere.** Save GEDCOM for other genealogy programs, or JSON.
 
@@ -65,7 +65,7 @@ The download is a zip file with your photos and `family.db`, an SQLite database 
 | Table | One row for each | Main columns |
 | --- | --- | --- |
 | `family_profile` | Family tree, so only one | `title`, `other_spellings`, `origin_place`, `languages`, `history`, `notes` |
-| `person` | Person | `name`, `sex`, `birth_date`, `birth_place`, `death_date`, `death_place`, `notes`, `details` |
+| `person` | Person | `name`, `sex`, `birth_date`, `birth_place`, `death_date`, `death_place`, `notes`, `details`, `important` |
 | `person_name` | Other version of someone's name | `person_id`, `name`, `kind`, `language` |
 | `family` | Couple, or single known parent | `kind`, `start_date`, `end_date` |
 | `family_partner` | Partner in a couple | `family_id`, `person_id` |
